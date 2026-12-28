@@ -92,7 +92,7 @@ footer .script{color:#e9e4cf;font-size:40px}footer p{font-size:13.5px;opacity:.9
 
 <section id="bosuutap">
 <div class="sec-head"><div class="script">Bộ sưu tập</div><h2>ÁO DÀI TẾT 2027</h2>
-<p>30 mẫu chọn lọc · shop uy tín · đánh giá cao · giá thật trên Shopee</p></div>
+<p>21 mẫu chọn lọc · shop uy tín · đánh giá cao · giá thật trên Shopee</p></div>
 <div class="filters" id="filters"><button data-cat="all" class="on">Tất cả</button><button data-cat="lua-gam" class="">Lụa gấm cao cấp</button><button data-cat="cach-tan" class="">Cách tân trẻ trung</button><button data-cat="do-tet" class="">Đỏ Tết truyền thống</button><button data-cat="pastel" class="">Pastel chụp xuân</button><button data-cat="me-be" class="">Mẹ & bé</button></div>
 <div class="grid" id="grid">
   <article class="card" data-cat="lua-gam"><div class="ph">
@@ -276,7 +276,12 @@ footer .script{color:#e9e4cf;font-size:40px}footer p{font-size:13.5px;opacity:.9
 
 <section class="pillars">
 <div class="pillar"><div class="ic">🧵</div><h3>LỤA GẤM CAO CẤP</h3><p>Mềm mịn, thoáng mát, cảm giác dễ chịu suốt ngày xuân.</p></div>
-<div class="pillar"><div class="ic">👗</div><h3>THIẾT KẾ TRUYỀN THỐNG</h3><p>Tôn dáng, thanh lịch, phù hợp nhiều dịp lễ Tết, chụp ảnh, du xuân.</p></div>const filters=document.getElementById("filters");
+<div class="pillar"><div class="ic">👗</div><h3>THIẾT KẾ TRUYỀN THỐNG</h3><p>Tôn dáng, thanh lịch, phù hợp nhiều dịp lễ Tết, chụp ảnh, du xuân.</p></div>
+<div class="pillar"><div class="ic">🪷</div><h3>THỦ CÔNG TINH TẾ</h3><p>Đường may tỉ mỉ, chi tiết đính kết chăm chút cho ngày Tết trọn vẹn.</p></div>
+</section>
+</main>
+<footer><div class="script">Nàng Thơ</div><p>ĐÓN TẾT · Hotline/Zalo: 092 652 9999</p><p>Giá và ưu đãi hiển thị tại thời điểm chọn mẫu, vui lòng xem giá cuối trên Shopee.</p></footer>
+<script>const filters=document.getElementById("filters");
 filters.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   filters.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
   document.querySelectorAll("#grid .card").forEach(c=>c.style.display=(b.dataset.cat==="all"||c.dataset.cat===b.dataset.cat)?"":"none");});
